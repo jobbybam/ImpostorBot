@@ -1,0 +1,23 @@
+{
+  "name": "among-us-voice-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that automatically splits Living/Ghost players into separate voice channels for Among Us, based on live game events.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy-commands": "node src/deploy-commands.js",
+    "simulate": "node simulator.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.0",
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.107.0"
+  }
+}
